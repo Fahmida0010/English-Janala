@@ -1,7 +1,7 @@
 # ENGLISH <img width="25px" src="./assets/logo.png" /> JANALA
 
 ---
-
+live link = https://luxury-truffle-daa05f.netlify.app
 ## ⚡ API Endpoints
 
 1. Get ⚡ All Levels
